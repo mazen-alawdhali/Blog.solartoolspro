@@ -1,1 +1,82 @@
+name: Publish Scheduled Articles
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check and publish due articles
+        run: |
+          node -e '
+          const fs = require("fs");
+          if (!fs.existsSync("scheduled.json")) process.exit(0);
+          const scheduled = JSON.parse(fs.readFileSync("scheduled.json", "utf8") || "[]");
+          if (!Array.isArray(scheduled) || scheduled.length === 0) process.exit(0);
+
+          const now = Date.now();
+          const due = scheduled.filter(item => new Date(item.publishAt).getTime() <= now);
+          if (due.length === 0) process.exit(0);
+
+          const remaining = scheduled.filter(item => new Date(item.publishAt).getTime() > now);
+          let articles = fs.existsSync("articles.json") ? JSON.parse(fs.readFileSync("articles.json", "utf8") || "[]") : [];
+
+          due.sort((a, b) => new Date(a.publishAt) - new Date(b.publishAt));
+          for (const item of due) {
+            if (item.editArticleId) {
+              const idx = articles.findIndex(a => a.id == item.editArticleId);
+              if (idx !== -1) {
+                articles[idx].title = item.title;
+                articles[idx].description = item.description;
+                articles[idx].body = item.body;
+                articles[idx].category = item.category;
+                continue;
+              }
+            }
+            articles.unshift({
+              id: item.id || Date.now(),
+              title: item.title,
+              description: item.description,
+              body: item.body,
+              category: item.category
+            });
+          }
+
+          fs.writeFileSync("articles.json", JSON.stringify(articles, null, 2), "utf8");
+          fs.writeFileSync("scheduled.json", JSON.stringify(remaining, null, 2), "utf8");
+
+          let rssXml = `<?xml version="1.0" encoding="UTF-8" ?>\n<rss version="2.0">\n<channel>\n    <title>مدونة منصة أدوات الطاقة الشمسية والتقنية</title>\n    <link>https://blog.solartoolspro.com</link>\n    <description>دليلك إلى أحدث المقالات التقنية، و أنظمة الطاقة الشمسية و البديلة، والهواتف الذكية والحواسيب.</description>\n    <language>ar</language>`;
+          for (const art of articles) {
+            const articleUrl = `https://blog.solartoolspro.com/?id=${art.id}`;
+            const safeTitle = (art.title || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+            const safeDesc = (art.description || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+            let imgTag = `<enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />`;
+            if (art.body) {
+              const m = art.body.match(/<img[^>]+src=["\x27]([^"\x27]+)["\x27]/i);
+              if (m && m[1]) {
+                imgTag = `\n        <enclosure url="${m[1].replace(/&/g, "&amp;")}" length="0" type="image/jpeg" />`;
+              }
+            }
+            rssXml += `\n    <item>\n        <title>${safeTitle}</title>\n        <link>${articleUrl}</link>\n        <description>${safeDesc}</description>\n        <guid>${articleUrl}</guid>${imgTag}\n    </item>`;
+          }
+          rssXml += `\n</channel>\n</rss>`;
+          fs.writeFileSync("rss.xml", rssXml, "utf8");
+          console.log("Published due articles:", due.length);
+          '
+
+      - name: Commit and push published updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add articles.json scheduled.json rss.xml
+          git diff --staged --quiet || (git commit -m "⏰ نشر تلقائي للمقالات المجدولة" && git push)
 
