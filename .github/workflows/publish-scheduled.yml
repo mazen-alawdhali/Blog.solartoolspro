@@ -17,7 +17,7 @@ jobs:
 
       - name: Check and publish due articles
         run: |
-          node -e '
+          node << 'EOF'
           const fs = require("fs");
           if (!fs.existsSync("scheduled.json")) process.exit(0);
           const scheduled = JSON.parse(fs.readFileSync("scheduled.json", "utf8") || "[]");
@@ -61,7 +61,7 @@ jobs:
             const safeDesc = (art.description || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
             let imgTag = `<enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />`;
             if (art.body) {
-              const m = art.body.match(/<img[^>]+src=["\x27]([^"\x27]+)["\x27]/i);
+              const m = art.body.match(/<img[^>]+src=["']([^"']+)["']/i);
               if (m && m[1]) {
                 imgTag = `\n        <enclosure url="${m[1].replace(/&/g, "&amp;")}" length="0" type="image/jpeg" />`;
               }
@@ -71,7 +71,7 @@ jobs:
           rssXml += `\n</channel>\n</rss>`;
           fs.writeFileSync("rss.xml", rssXml, "utf8");
           console.log("Published due articles:", due.length);
-          '
+          EOF
 
       - name: Commit and push published updates
         run: |
@@ -79,4 +79,3 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add articles.json scheduled.json rss.xml
           git diff --staged --quiet || (git commit -m "⏰ نشر تلقائي للمقالات المجدولة" && git push)
-
