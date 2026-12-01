@@ -20,20 +20,6 @@
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795966337867_0_1795966292879.webp" length="0" type="image/jpeg" />
     </item>
     <item>
-        <title>أسس تحجيم منظومات الطاقة الشمسية المستقلة والهجينة: المعادلات ومعاملات الأمان</title>
-        <link>https://blog.solartoolspro.com/?id=1795915970385</link>
-        <description>تعرف على أسس ومعايير تصميم منظومات الطاقة الشمسية المستقلة والهجينة، وأهم عوامل الأمان والفواقد، واستخدم حاسبة منظومات الطاقة لتقدير احتياجاتك بدقة وسرعة.</description>
-        <guid>https://blog.solartoolspro.com/?id=1795915970385</guid>
-        <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795913390991_0_1795913102950.webp" length="0" type="image/jpeg" />
-    </item>
-    <item>
-        <title>دليلك العملي لحساب الأحمال الكهربائية وتجنب أخطاء تيار الإقلاع</title>
-        <link>https://blog.solartoolspro.com/?id=1795912654083</link>
-        <description>تعلم الطريقة الهندسية الدقيقة لحصر وحساب الأحمال الكهربائية في منزلك، والفرق بين القدرة المستمرة وقدرة الإقلاع، واستخدم حاسبة الأحمال الكهربائية لتصميم منظومتك بدقة.</description>
-        <guid>https://blog.solartoolspro.com/?id=1795912654083</guid>
-        <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795911465340_0_1795909209259.webp" length="0" type="image/jpeg" />
-    </item>
-    <item>
         <title>الحماية الكهربائية في الطاقة الشمسية: قواطع DC وSPD</title>
         <link>https://blog.solartoolspro.com/?id=1795799824072</link>
         <description>الفرق بين قواطع التيار المستمر DC والمتردد AC في الطاقة الشمسية، وكيفية اختيار الفيوزات ومانعات الصواعق SPD لحماية منظومتك من الحرائق.</description>
@@ -68,6 +54,13 @@
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795305896396_0_1795305876026.webp" length="0" type="image/jpeg" />
     </item>
     <item>
+        <title>دليلك العملي لحساب الأحمال الكهربائية وتجنب أخطاء تيار الإقلاع</title>
+        <link>https://blog.solartoolspro.com/?id=1795912654083</link>
+        <description>تعلم الطريقة الهندسية الدقيقة لحصر وحساب الأحمال الكهربائية في منزلك، والفرق بين القدرة المستمرة وقدرة الإقلاع، واستخدم حاسبة الأحمال الكهربائية لتصميم منظومتك بدقة.</description>
+        <guid>https://blog.solartoolspro.com/?id=1795912654083</guid>
+        <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795911465340_0_1795909209259.webp" length="0" type="image/jpeg" />
+    </item>
+    <item>
         <title>تأثير زاوية الميلان (Tilt Angle) والاتجاه على إنتاجية الألواح الشمسية: الحساب الهندسي والضبط الفصلي</title>
         <link>https://blog.solartoolspro.com/?id=1795296858096</link>
         <description>مقال شامل لحساب زاوية ميلان الألواح الشمسية المثلى حسب خط العرض، ومعادلات الفاقد الناتج عن انحراف الزاوية والمسافة الآمنة لمنع التظليل الذاتي بين الصفوف.</description>
@@ -93,6 +86,13 @@
         <link>https://blog.solartoolspro.com/?id=1795206211362</link>
         <description>دراسة حول المعايير الفيزيائية والكهربائية لاختيار جهد النظام الشمسي (12V، 24V، 48V)، وتأثير الجهد على التيار، هبوط الجهد، مقاطع الكابلات، وكفاءة الإنفرتر والبطاريات.</description>
         <guid>https://blog.solartoolspro.com/?id=1795206211362</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+    </item>
+    <item>
+        <title>أسس تحجيم منظومات الطاقة الشمسية المستقلة والهجينة: المعادلات ومعاملات الأمان</title>
+        <link>https://blog.solartoolspro.com/?id=1795915970385</link>
+        <description>تعرف على أسس ومعايير تصميم منظومات الطاقة الشمسية المستقلة والهجينة، وأهم عوامل الأمان والفواقد، واستخدم حاسبة منظومات الطاقة لتقدير احتياجاتك بدقة وسرعة.</description>
+        <guid>https://blog.solartoolspro.com/?id=1795915970385</guid>
+        <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795913390991_0_1795913102950.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيف تكشف بطاريات الليثيوم المجددة والبرمجة الوهمية لنظام الـ BMS قبل الشراء؟</title>
