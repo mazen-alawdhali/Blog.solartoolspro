@@ -348,6 +348,119 @@ def build_article_html(article: dict, base_css: str) -> str:
 """
 
 
+
+def format_home_date(art) -> str:
+    if art.get("date"):
+        return str(art["date"])
+    try:
+        num = int(str(art.get("id", "")).strip())
+        if num > 1_000_000_000_000:
+            dt = datetime.fromtimestamp(num / 1000.0, tz=timezone.utc)
+            return f"{dt.day} {ARABIC_MONTHS[dt.month - 1]} {dt.year}"
+    except Exception:
+        pass
+    return ""
+
+
+def render_home_cards(articles: list, limit: int = 5) -> str:
+    cards_html = []
+    for art in articles[:limit]:
+        art_id = str(art["id"]).strip()
+        raw_title = art.get("title", "مقال تقني")
+        raw_desc = art.get("description", "")
+        title = html.escape(raw_title)
+        desc = html.escape(raw_desc)
+        body = fix_body_assets(art.get("body", ""), raw_title)
+        read_time = estimate_read_time(body)
+        article_date = format_home_date(art)
+        date_span = f"<span>📅 {html.escape(article_date)}</span>" if article_date else ""
+
+        raw_cat = art.get("category") or "عام"
+        cats = [c.strip() for c in str(raw_cat).split("|") if c.strip()]
+        tags_list = []
+        for c in cats:
+            if c in ("☀️ الطاقة الشمسية", "الطاقة الشمسية"):
+                c = "☀️ الطاقة الشمسية والبديلة"
+            elif "أدوات" in c or "⚙️" in c:
+                c = "💡 أدوات ذكية"
+            tags_list.append(f'<span class="article-category-tag">{html.escape(c)}</span>')
+        tags_html = " ".join(tags_list)
+
+        cards_html.append(f"""
+                    <div class="article-card" id="card-{art_id}">
+                        <div class="article-meta">
+                            <span>⏱️ {read_time} دقائق</span> <span class="views-badge" id="views-{art_id}">👁️ --</span>
+                            {date_span}
+                            <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
+                                {tags_html}
+                            </div>
+                        </div>
+                        <h2><a href="articles/{art_id}.html" style="color: inherit; text-decoration: none;">{title}</a></h2>
+                        <p>{desc}</p>
+                        <div class="article-body" id="body-{art_id}">
+                            {body}
+                            <div style="margin-top: 22px; padding-top: 15px; border-top: 1px dashed #334155; text-align: center; line-height: 1.6;">
+                                <div style="color: #facc15; font-size: 14px; font-weight: bold; margin-bottom: 6px;">
+                                    💛 فضلاً .. شارك المنشور ليستفيد غيرك.
+                                </div>
+                                <div style="color: #94a3b8; font-size: 13px;">
+                                    للمزيد من المقالات التقنية حول عالم الطاقة والتقنية تابعنا دائماً على مدونة أدوات الطاقة والتقنية.
+                                </div>
+                            </div>
+                            <div class="share-section">
+                                <a href="https://www.facebook.com/profile.php?id=61595054055544" target="_blank" class="main-action-btn btn-fb-follow" title="تابعنا على فيسبوك">
+                                    <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                                    تابعنا
+                                </a>
+                                <div style="flex: 1; position: relative;">
+                                    <button class="main-action-btn btn-share-menu-toggle" onclick="toggleShareBubble({art_id})" style="width: 100%;">
+                                        مشاركة
+                                        <svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92c0-1.61-1.31-2.92-2.92-2.92z"/></svg>
+                                    </button>
+                                    <div class="modern-share-bubble" id="shareBubble-{art_id}">
+                                        <button class="circle-icon-btn circle-wa" onclick="shareToWhatsApp({art_id})" title="واتساب">
+                                            <svg viewBox="0 0 24 24"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984 0 1.764.459 3.487 1.332 5.006l-1.417 5.176 5.297-1.388c1.464.798 3.112 1.218 4.773 1.219h.005c5.507 0 9.99-4.478 9.99-9.985 0-2.667-1.038-5.174-2.925-7.062a9.92 9.92 0 0 0-7.059-2.952zm5.72 13.911c-.237.667-1.378 1.275-1.928 1.331-.502.053-1.156.076-3.342-.828-2.793-1.154-4.595-4.004-4.735-4.189-.138-.186-1.134-1.509-1.134-2.879 0-1.37.718-2.044.973-2.321.255-.278.556-.347.741-.347.185 0 .37.002.532.01.173.008.405-.066.635.486.237.568.81 1.972.88 2.112.07.139.116.301.023.486-.093.185-.139.301-.278.463-.139.162-.292.361-.417.486-.139.139-.283.295-.122.572.162.277.718 1.184 1.542 1.918 1.058.942 1.95 1.233 2.228 1.372.278.139.44.116.602-.07.162-.185.695-.81.88-1.088.185-.278.37-.231.625-.139.255.093 1.62.764 1.898.903.278.139.463.208.532.324.07.116.07.671-.167 1.338z"/></svg>
+                                        </button>
+                                        <button class="circle-icon-btn circle-tg" onclick="shareToTelegram({art_id})" title="تلجرام">
+                                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                                        </button>
+                                        <button class="circle-icon-btn circle-fb" onclick="shareToFacebook({art_id})" title="مشاركة على فيسبوك">
+                                            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                                        </button>
+                                        <button class="circle-icon-btn circle-tw" onclick="shareToTwitter({art_id})" title="تويتر / X">
+                                            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button class="main-action-btn btn-copy-main" id="copyBtn-{art_id}" onclick="copyArticleLink({art_id}, this)">
+                                    <svg viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                                    نسخ
+                                    <span class="copy-tooltip" id="tooltip-{art_id}">تم النسخ ✓</span>
+                                </button>
+                            </div>
+                        </div>
+                        <button class="toggle-btn" id="btn-{art_id}" onclick="toggleArticle({art_id})">قراءة المقال كاملاً 📖</button>
+                    </div>""")
+    return "\n".join(cards_html)
+
+
+def update_index_static_cards(index_path: str, articles: list) -> None:
+    raw = open(index_path, encoding="utf-8").read()
+    pattern = r"(<!-- ARTICLES_STATIC_START -->)(.*?)(<!-- ARTICLES_STATIC_END -->)"
+    if not re.search(pattern, raw, re.DOTALL):
+        return
+    cards = render_home_cards(articles, limit=5)
+    updated = re.sub(
+        pattern,
+        lambda m: f"{m.group(1)}\n{cards}\n        {m.group(3)}",
+        raw,
+        count=1,
+        flags=re.DOTALL,
+    )
+    with open(index_path, "w", encoding="utf-8") as f:
+        f.write(updated)
+
+
 def build_sitemap(urls: list[str]) -> str:
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     static_pages = [
@@ -404,7 +517,8 @@ def main(articles_path: str = ARTICLES_JSON, index_path: str = INDEX_HTML, out_r
     with open(sitemap_path, "w", encoding="utf-8") as sm_f:
         sm_f.write(build_sitemap(article_urls))
 
-    print(f"Generated {len(article_urls)} article pages + {sitemap_path}")
+    update_index_static_cards(index_path, articles)
+    print(f"Generated {len(article_urls)} article pages + {sitemap_path} + updated {index_path}")
 
 
 if __name__ == "__main__":
