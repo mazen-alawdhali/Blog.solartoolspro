@@ -522,17 +522,64 @@
         .loading, .error-msg { text-align: center; padding: 30px; color: #94a3b8; font-size: 14px; }
     
         .article-body { display: block !important; }
-
+        .blog-nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 0 auto 18px;
+        }
+        .blog-nav a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            color: #e2e8f0;
+            padding: 8px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 13.5px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .blog-nav svg, .btn-browse-all svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+        .blog-nav a.nav-home {
+            border-color: #38bdf8;
+            color: #38bdf8;
+            background-color: rgba(56, 189, 248, 0.1);
+        }
+    
     </style>
 </head>
 <body>
     <header>
         <div class="hero-banner">
-            <a href="/" style="color:#38bdf8; text-decoration:none; font-size:13px; font-weight:bold; display:inline-block; margin-bottom:8px;">← العودة إلى جميع المقالات</a>
             <h1>مدونة أدوات الطاقة الشمسية والتقنية - SolarToolsPro</h1>
             <p class="subtitle">أحدث المقالات التقنية، أنظمة الطاقة، الهواتف الذكية، والحواسيب</p>
         </div>
     </header>
+
+    <nav class="blog-nav" aria-label="التنقل الرئيسي">
+        <a href="/" class="nav-home">
+            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            الرئيسية
+        </a>
+        <a href="/about.html">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            نبذة عنا
+        </a>
+        <a href="/contact.html">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            اتصل بنا
+        </a>
+    </nav>
 
     <main>
         <article class="article-card" id="card-1794446213249">
@@ -620,6 +667,8 @@
                         <span class="copy-tooltip" id="tooltip-1794446213249">تم النسخ ✓</span>
                     </button>
                 </div>
+
+                <a href="/" class="toggle-btn btn-browse-all" style="display:flex; justify-content:center; align-items:center; gap:8px; text-decoration:none; margin-top:16px;"><svg viewBox="0 0 24 24"><path d="M4 11h5V5H4v6zm0 7h5v-6H4v6zm6 0h5v-6h-5v6zm6 0h5v-6h-5v6zm-6-7h5V5h-5v6zm6-6v6h5V5h-5z"/></svg> تصفح جميع المقالات</a>
             </div>
         </article>
     </main>
