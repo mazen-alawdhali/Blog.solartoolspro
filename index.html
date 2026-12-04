@@ -530,7 +530,7 @@
             cursor: pointer;
         }
 
-        .footer-links a:hover { color: #10b981; }
+        .footer-links a:hover { color: #10b981; } .views-badge { display: inline-flex; align-items: center; gap: 4px; color: #34d399; font-weight: 700; } .blog-counter-capsule { display: inline-flex; align-items: center; gap: 8px; background: rgba(30, 41, 59, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 50px; padding: 6px 16px; margin-top: 16px; font-size: 13px; color: #cbd5e1; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); } .blog-counter-capsule span { color: #38bdf8; font-weight: 800; font-size: 14px; }
 
         .loading, .error-msg { text-align: center; padding: 30px; color: #94a3b8; font-size: 14px; }
     </style>
@@ -595,7 +595,7 @@
             <a href="about.html">نبذة عنا</a> |
             <a href="contact.html">اتصل بنا</a>
         </div>
-        <p>جميع الحقوق محفوظة © 2026 لمدونة أدوات الطاقة والتقنية</p>
+        <p>جميع الحقوق محفوظة © 2026 لمدونة أدوات الطاقة والتقنية</p> <div class="blog-counter-capsule">👁️ إجمالي زيارات المدونة: <span id="blogTotalViews">...</span></div>
         <div class="footer-links">
             <a onclick="openApp('https://calc.solartoolspro.com')">الحاسبة الذكية</a> |
             <a onclick="openApp('https://panels.solartoolspro.com')">حاسبة الألواح</a> |
@@ -732,7 +732,7 @@
                 html += `
                     <div class="article-card" id="card-${art.id}">
                         <div class="article-meta">
-                            <span>⏱️ ${readTime} دقائق</span>
+                            <span>⏱️ ${readTime} دقائق</span> <span class="views-badge" id="views-${art.id}">👁️ --</span>
                             ${articleDate !== 'وقت غير محدد' ? `<span>📅 ${articleDate}</span>` : ''}
                             <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
                                 ${tagsHtml}
@@ -793,7 +793,7 @@
                     </div>
                 `;
             });
-            container.innerHTML = html;
+            container.innerHTML = html; if (typeof loadPageArticlesViews === 'function') loadPageArticlesViews(paginatedArticles);
             renderPaginationControls();
         }
 
@@ -852,8 +852,8 @@
                 btn.innerText = 'قراءة المقال كاملاً 📖';
                 document.getElementById(`card-${id}`).scrollIntoView({ behavior: 'smooth' });
             } else {
-                bodyDiv.style.display = 'block';
-                btn.innerText = 'إخفاء المقال ✖';
+
+                bodyDiv.style.display = 'block'; btn.innerText = 'إخفاء المقال ✖'; if (typeof trackArticleView === 'function') trackArticleView(id);
                 if (window.MathJax && window.MathJax.typesetPromise) {
                     window.MathJax.typesetPromise([bodyDiv]);
                 }
@@ -976,7 +976,7 @@
             window.open(baseUrl, '_blank');
         }
 
-        fetchArticles();
+        const COUNTER_API_URL = 'https://blog.solartoolspro.com/api/counter'; async function callCounterApi(key, mode) { try { const r = await fetch(`${COUNTER_API_URL}?key=${encodeURIComponent(key)}&mode=${mode}`); if (!r.ok) return null; const d = await r.json(); return typeof d.count === 'number' ? d.count : null; } catch (e) { return null; } } async function initBlogTotalCounter() { const el = document.getElementById('blogTotalViews'); if (!el) return; const isOwner = localStorage.getItem('ignore_my_views') === '1'; const visited = sessionStorage.getItem('blog_total_hit'); const mode = (!isOwner && !visited) ? 'hit' : 'get'; const count = await callCounterApi('blog_total', mode); if (count !== null) { el.innerText = count.toLocaleString('en-US'); if (mode === 'hit') sessionStorage.setItem('blog_total_hit', '1'); } else { el.innerText = '—'; } } async function trackArticleView(id) { if (!id) return; const el = document.getElementById(`views-${id}`); const isOwner = localStorage.getItem('ignore_my_views') === '1'; const key = `blog_art_${id}`; const seen = sessionStorage.getItem(key); const mode = (!isOwner && !seen) ? 'hit' : 'get'; const count = await callCounterApi(key, mode); if (count !== null) { if (el) el.innerText = `👁️ ${count.toLocaleString('en-US')}`; if (mode === 'hit') sessionStorage.setItem(key, '1'); } } function loadPageArticlesViews(list) { const urlId = new URLSearchParams(window.location.search).get('id') || (window.location.hash ? window.location.hash.replace('#', '') : ''); list.forEach(art => { if (String(art.id) === String(urlId)) { trackArticleView(art.id); } else { callCounterApi(`blog_art_${art.id}`, 'get').then(c => { const el = document.getElementById(`views-${art.id}`); if (el && c !== null) el.innerText = `👁️ ${c.toLocaleString('en-US')}`; }); } }); } initBlogTotalCounter(); fetchArticles();
     </script>
 </body>
 </html>
