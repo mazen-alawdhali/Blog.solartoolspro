@@ -2,7 +2,6 @@ const CACHE_NAME = 'solar-blog-v2';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
-    './admin.html', // 🌟 إضافة لوحة التحكم هنا لكي تدعم التثبيت والعمل أوفلاين
     // تم حذف './articles.json' من هنا تماماً لضمان عدم تخزينه مؤقتاً
     './site.webmanifest',
     './favicon-96x96.png',
@@ -11,7 +10,7 @@ const ASSETS_TO_CACHE = [
     './apple-touch-icon.png'
 ];
 
-// تثبيت الخدمة وتخزين الملفات الأساسية مؤقتاً
+// تثبيت الخدمة وتخزين الملفات الأساسية مؤقتاً[span_2](start_span)[span_2](end_span)
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE_NAME).then((cache) => {
@@ -21,7 +20,7 @@ self.addEventListener('install', (event) => {
     self.skipWaiting();
 });
 
-// تفعيل الخدمة وتنظيف الكاش القديم إن وجد
+// تفعيل الخدمة وتنظيف الكاش القديم إن وجد[span_3](start_span)[span_3](end_span)
 self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys().then((keys) => {
@@ -37,7 +36,7 @@ self.addEventListener('activate', (event) => {
     self.clients.claim();
 });
 
-// استراتيجية الجلب المخصصة
+// استراتيجية الجلب المخصصة لملف articles.json[span_4](start_span)[span_4](end_span)
 self.addEventListener('fetch', (event) => {
     // 🌟 إذا كان الطلب يخص ملف articles.json، يتم جلبه من الشبكة حصرياً لتظهر التحديثات والحذف فوراً
     if (event.request.url.includes('articles.json')) {
@@ -45,7 +44,7 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-    // باقي ملفات الموقع ولوحة التحكم تعمل بنظام الشبكة أولاً مع العودة للكاش عند انقطاع الإنترنت
+    // باقي ملفات الموقع تعمل بالطريقة العادية
     event.respondWith(
         fetch(event.request)
             .then((response) => {
