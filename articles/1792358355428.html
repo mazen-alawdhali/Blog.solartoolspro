@@ -617,14 +617,25 @@
         const ARTICLE_DESC = "أسباب انتفاخ بطاريات الليثيوم في الهواتف ومنظومات الطاقة الشمسية، مع خطوات بسيطة للحفاظ على أمان البطارية وعمرها الافتراضي.";
         const COUNTER_API_URL = "https://blog.solartoolspro.com/api/counter";
 
-        fetch(`${COUNTER_API_URL}?id=${ARTICLE_ID}&action=hit`)
+        const isOwner = localStorage.getItem("ignore_my_views") === "1";
+        const artKey = `blog_art_${ARTICLE_ID}`;
+        const seen = sessionStorage.getItem(artKey);
+        const mode = (!isOwner && !seen) ? "hit" : "get";
+        fetch(`${COUNTER_API_URL}?key=${encodeURIComponent(artKey)}&mode=${mode}`)
             .then(r => r.json())
             .then(data => {
                 const el = document.getElementById(`views-${ARTICLE_ID}`);
-                if (el && data && data.views !== undefined) {
-                    el.textContent = "👣 " + data.views;
+                if (el && data && typeof data.count === "number") {
+                    el.textContent = "👣 " + data.count.toLocaleString("en-US");
+                    if (mode === "hit") sessionStorage.setItem(artKey, "1");
                 }
             }).catch(() => {});
+
+        if (!isOwner && !sessionStorage.getItem("blog_total_hit")) {
+            fetch(`${COUNTER_API_URL}?key=blog_total&mode=hit`)
+                .then(r => { if (r.ok) sessionStorage.setItem("blog_total_hit", "1"); })
+                .catch(() => {});
+        }
 
         function toggleShareBubble() {
             const b = document.getElementById(`shareBubble-${ARTICLE_ID}`);
