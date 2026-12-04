@@ -90,5 +90,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -f scheduled.json ] || echo "[]" > scheduled.json
-          git add articles.json scheduled.json rss.xml sitemap.xml articles/
+          git add index.html articles.json scheduled.json rss.xml sitemap.xml articles/
           git diff --staged --quiet || (git commit -m "⏰ تحديث تلقائي للمقالات وصفحات السيو" && git pull --rebase origin main && git push)
