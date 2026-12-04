@@ -537,7 +537,7 @@
     <main>
         <article class="article-card" id="card-1794403570603">
             <div class="article-meta">
-                <span>⏱️ 4 دقائق</span> <span class="views-badge" id="views-1794403570603">👁️ --</span>
+                <span>⏱️ 4 دقائق</span> <span class="views-badge" id="views-1794403570603">👣 --</span>
                 <span>📅 11 نوفمبر 2026</span>
                 <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
                     <span class="article-category-tag">☀️ الطاقة الشمسية والبديلة</span>
@@ -622,7 +622,7 @@
             .then(data => {
                 const el = document.getElementById(`views-${ARTICLE_ID}`);
                 if (el && data && data.views !== undefined) {
-                    el.textContent = "👁️ " + data.views;
+                    el.textContent = "👣 " + data.views;
                 }
             }).catch(() => {});
 
