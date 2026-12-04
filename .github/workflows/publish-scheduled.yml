@@ -3,6 +3,11 @@ name: Publish Scheduled Articles
 on:
   schedule:
     - cron: '*/15 * * * *'
+  push:
+    paths:
+      - 'articles.json'
+      - 'index.html'
+      - 'build_blog.py'
   workflow_dispatch:
 
 permissions:
@@ -17,7 +22,7 @@ jobs:
 
       - name: Check and publish due articles
         run: |
-          node << 'EOF'
+          node << 'NODE_EOF'
           const fs = require("fs");
           if (!fs.existsSync("scheduled.json")) process.exit(0);
           const scheduled = JSON.parse(fs.readFileSync("scheduled.json", "utf8") || "[]");
@@ -56,7 +61,7 @@ jobs:
 
           let rssXml = `<?xml version="1.0" encoding="UTF-8" ?>\n<rss version="2.0">\n<channel>\n    <title>مدونة منصة أدوات الطاقة الشمسية والتقنية</title>\n    <link>https://blog.solartoolspro.com</link>\n    <description>دليلك إلى أحدث المقالات التقنية، و أنظمة الطاقة الشمسية و البديلة، والهواتف الذكية والحواسيب.</description>\n    <language>ar</language>`;
           for (const art of articles) {
-            const articleUrl = `https://blog.solartoolspro.com/?id=${art.id}`;
+            const articleUrl = `https://blog.solartoolspro.com/articles/${art.id}.html`;
             const safeTitle = (art.title || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
             const safeDesc = (art.description || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
             let imgTag = `<enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />`;
@@ -71,12 +76,15 @@ jobs:
           rssXml += `\n</channel>\n</rss>`;
           fs.writeFileSync("rss.xml", rssXml, "utf8");
           console.log("Published due articles:", due.length);
-          EOF
+          NODE_EOF
+
+      - name: Generate static article pages and sitemap
+        run: python3 build_blog.py
 
       - name: Commit and push published updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -f scheduled.json ] || echo "[]" > scheduled.json
-          git add articles.json scheduled.json rss.xml
-          git diff --staged --quiet || (git commit -m "⏰ نشر تلقائي للمقالات المجدولة" && git push)
+          git add articles.json scheduled.json rss.xml sitemap.xml articles/
+          git diff --staged --quiet || (git commit -m "⏰ تحديث تلقائي للمقالات وصفحات السيو" && git push)
