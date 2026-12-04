@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: publish-articles
+  cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -87,4 +91,4 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           [ -f scheduled.json ] || echo "[]" > scheduled.json
           git add articles.json scheduled.json rss.xml sitemap.xml articles/
-          git diff --staged --quiet || (git commit -m "⏰ تحديث تلقائي للمقالات وصفحات السيو" && git push)
+          git diff --staged --quiet || (git commit -m "⏰ تحديث تلقائي للمقالات وصفحات السيو" && git pull --rebase origin main && git push)
