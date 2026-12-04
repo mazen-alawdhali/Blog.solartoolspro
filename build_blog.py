@@ -157,7 +157,7 @@ def build_article_html(article: dict, base_css: str) -> str:
     <main>
         <article class="article-card" id="card-{art_id}">
             <div class="article-meta">
-                <span>⏱️ {read_time} دقائق</span> <span class="views-badge" id="views-{art_id}">👁️ --</span>
+                <span>⏱️ {read_time} دقائق</span> <span class="views-badge" id="views-{art_id}">👣 --</span>
                 {date_html}
                 <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
                     {tags_html}
@@ -242,7 +242,7 @@ def build_article_html(article: dict, base_css: str) -> str:
             .then(data => {{
                 const el = document.getElementById(`views-${{ARTICLE_ID}}`);
                 if (el && data && data.views !== undefined) {{
-                    el.textContent = "👁️ " + data.views;
+                    el.textContent = "👣 " + data.views;
                 }}
             }}).catch(() => {{}});
 
