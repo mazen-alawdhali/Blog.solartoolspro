@@ -248,8 +248,14 @@ def build_article_html(article: dict, base_css: str) -> str:
 
         function toggleShareBubble() {{
             const b = document.getElementById(`shareBubble-${{ARTICLE_ID}}`);
-            if (b) b.classList.toggle("open");
+            if (b) b.classList.toggle("show");
         }}
+        document.addEventListener("click", (e) => {{
+            if (!e.target.closest(".btn-share-menu-toggle") && !e.target.closest(".modern-share-bubble")) {{
+                const b = document.getElementById(`shareBubble-${{ARTICLE_ID}}`);
+                if (b) b.classList.remove("show");
+            }}
+        }});
         function shareToWhatsApp() {{
             const text = `📌 ${{ARTICLE_TITLE}}\\n\\n${{ARTICLE_DESC}}\\n\\nاقرأ المقال كاملاً:\\n${{ARTICLE_URL}}`;
             window.open(`https://api.whatsapp.com/send?text=${{encodeURIComponent(text)}}`, "_blank");
