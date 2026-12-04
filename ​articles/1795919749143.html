@@ -537,7 +537,7 @@
     <main>
         <article class="article-card" id="card-1795919749143">
             <div class="article-meta">
-                <span>⏱️ 3 دقائق</span> <span class="views-badge" id="views-1795919749143">👁️ --</span>
+                <span>⏱️ 3 دقائق</span> <span class="views-badge" id="views-1795919749143">👣 --</span>
                 <span>📅 29 نوفمبر 2026</span>
                 <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
                     <span class="article-category-tag">☀️ الطاقة الشمسية والبديلة</span><span class="article-category-tag">💡 أدوات ذكية</span>
@@ -602,7 +602,7 @@
             <a href="/about.html">نبذة عنا</a> |
             <a href="/contact.html">اتصل بنا</a>
         </div>
-        <p>تصميم وتطوير <strong style="color:#10b981;">مازن العوذلي</strong> &copy; 2026 جميع الحقوق محفوظة</p>
+        <p>جميع الحقوق محفوظة &copy; 2026 لمدونة أدوات الطاقة والتقنية</p>
         <div class="footer-links">
             <a href="https://calc.solartoolspro.com" target="_blank" rel="noopener">الحاسبة الذكية</a> |
             <a href="https://panels.solartoolspro.com" target="_blank" rel="noopener">حاسبة الألواح</a> |
@@ -622,14 +622,20 @@
             .then(data => {
                 const el = document.getElementById(`views-${ARTICLE_ID}`);
                 if (el && data && data.views !== undefined) {
-                    el.textContent = "👁️ " + data.views;
+                    el.textContent = "👣 " + data.views;
                 }
             }).catch(() => {});
 
         function toggleShareBubble() {
             const b = document.getElementById(`shareBubble-${ARTICLE_ID}`);
-            if (b) b.classList.toggle("open");
+            if (b) b.classList.toggle("show");
         }
+        document.addEventListener("click", (e) => {
+            if (!e.target.closest(".btn-share-menu-toggle") && !e.target.closest(".modern-share-bubble")) {
+                const b = document.getElementById(`shareBubble-${ARTICLE_ID}`);
+                if (b) b.classList.remove("show");
+            }
+        });
         function shareToWhatsApp() {
             const text = `📌 ${ARTICLE_TITLE}\n\n${ARTICLE_DESC}\n\nاقرأ المقال كاملاً:\n${ARTICLE_URL}`;
             window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, "_blank");
