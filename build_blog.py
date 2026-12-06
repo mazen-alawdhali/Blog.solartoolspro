@@ -206,7 +206,7 @@ def build_article_html(article: dict, base_css: str) -> str:
     <main>
         <article class="article-card" id="card-{art_id}">
             <div class="article-meta">
-                <span>⏱️ {read_time} دقائق</span> <span class="views-badge" id="views-{art_id}">👣 --</span>
+                <span class="views-badge" id="views-{art_id}">👣 --</span>
                 {date_html}
                 <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
                     {tags_html}
@@ -389,7 +389,7 @@ def render_home_cards(articles: list, limit: int = 5) -> str:
         cards_html.append(f"""
                     <div class="article-card" id="card-{art_id}">
                         <div class="article-meta">
-                            <span>⏱️ {read_time} دقائق</span> <span class="views-badge" id="views-{art_id}">👁️ --</span>
+                            <span class="views-badge" id="views-{art_id}">👁️ --</span>
                             {date_span}
                             <div style="display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end;">
                                 {tags_html}
