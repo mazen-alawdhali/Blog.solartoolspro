@@ -728,7 +728,31 @@
             window.open(`https://t.me/share/url?url=${encodeURIComponent(ARTICLE_URL)}&text=${encodeURIComponent(text)}`, "_blank");
         }
         function shareToFacebook() {
-            window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(ARTICLE_URL)}`, "_blank");
+            const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+            const fullPostText = `📌 ${ARTICLE_TITLE}
+
+${ARTICLE_DESC}
+
+اقرأ المقال كاملاً:
+${ARTICLE_URL}`;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(fullPostText).catch(() => {});
+            }
+            if (isMobile && navigator.share) {
+                navigator.share({
+                    title: ARTICLE_TITLE,
+                    text: `📌 ${ARTICLE_TITLE}
+
+${ARTICLE_DESC}`,
+                    url: ARTICLE_URL
+                }).catch((err) => {
+                    if (err && err.name !== "AbortError") {
+                        window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(ARTICLE_URL)}`, "_blank");
+                    }
+                });
+            } else {
+                window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(ARTICLE_URL)}`, "_blank");
+            }
         }
         function shareToTwitter() {
             const text = `📌 ${ARTICLE_TITLE}\n\n${ARTICLE_DESC}`;
