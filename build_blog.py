@@ -179,6 +179,8 @@ def build_article_html(article: dict, base_css: str) -> str:
     <style>
 {base_css}
     </style>
+    <meta name="google-adsense-account" content="ca-pub-9780551626385647">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9780551626385647" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
