@@ -6,471 +6,478 @@
     <description>دليلك إلى أحدث المقالات التقنية، و أنظمة الطاقة الشمسية و البديلة، والهواتف الذكية والحواسيب.</description>
     <language>ar</language>
     <item>
+        <title>منظومات الضخ الشمسي الزراعي: كيف تشغّل مضخة المياه بالطاقة الشمسية دون بطاريات عبر إنفرتر VFD؟</title>
+        <link>https://blog.solartoolspro.com/?id=1797083261437</link>
+        <description>تعرّف على أسرار تشغيل مضخات المياه بالطاقة الشمسية باستخدام إنفرتر المضخات VFD دون بطاريات، وطريقة حساب قدرة الألواح الشمسية المناسبة للمضخة وحمايتها من الجفاف وتذبذب الإشعاع.</description>
+        <guid>https://blog.solartoolspro.com/?id=1797083261437</guid>
+        <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1797082480107_0_1797082400483.webp" length="0" type="image/jpeg" />
+    </item>
+    <item>
         <title>الفرق بين رموز شبكات المحمول G و E و H و H+ و 3G و 4G و LTE و 4G+ و 5G: دليل تقني شامل</title>
-        <link>https://blog.solartoolspro.com/articles/1796700268658.html</link>
+        <link>https://blog.solartoolspro.com/?id=1796700268658</link>
         <description>شرح تقني متعمق لمعاني رموز شبكات الهاتف المحمول من G و E مروراً بـ 3G و H و H+ وصولاً إلى 4G و LTE و 4G+ و 5G، مع توضيح السرعات النظرية والفروقات المعمارية والعملية لكل معيار.</description>
-        <guid>https://blog.solartoolspro.com/articles/1796700268658.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1796700268658</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1796700111663_0_1796699935488.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>التظليل الجزئي والبقع الساخنة: كيف تحمي دايودات المسار الجانبي ألواحك الشمسية من التلف؟</title>
-        <link>https://blog.solartoolspro.com/articles/1796427611387.html</link>
+        <link>https://blog.solartoolspro.com/?id=1796427611387</link>
         <description>شرح هندسي معمق لظاهرة التظليل الجزئي والانحياز العكسي وتكوّن البقع الساخنة (Hot Spots)، وكيف تحافظ دايودات المسار الجانبي (Bypass Diodes) على سلامة اللوح واستمرار الإنتاج.</description>
-        <guid>https://blog.solartoolspro.com/articles/1796427611387.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1796427611387</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1796427231106_0_1796426932345.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>لماذا تنطفئ منظومتك الشمسية قبل الفجر؟ 3 حسابات هندسية تحل المشكلة من جذورها</title>
-        <link>https://blog.solartoolspro.com/articles/1796405035289.html</link>
+        <link>https://blog.solartoolspro.com/?id=1796405035289</link>
         <description>دليلك الهندسي العملي لتجنب نفاد البطاريات ليلاً: تعلم كيف تحسب الأحمال، وتوازن عدد الألواح الشمسية، وتضبط عمق التفريغ الآمن (DoD) بدقة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1796405035289.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1796405035289</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1796404529494_0_1796404473354.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كبسولة الحماية الذاتية لموصلات MC4: الدرع الواقي لمنظومتك الشمسية ضد الحرائق وفقدان الطاقة</title>
-        <link>https://blog.solartoolspro.com/articles/1796314762483.html</link>
+        <link>https://blog.solartoolspro.com/?id=1796314762483</link>
         <description>كيف تحمي وصلات الألواح الشمسية MC4 من التآكل والقوس الكهربائي؟ اكتشف آلية عمل كبسولة الحماية الذاتية وخطوات تركيبها الصحيحة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1796314762483.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1796314762483</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1796314558204_0_1796313912782.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>خطوات تصميم منظومة طاقة شمسية منزلية متكاملة من الصفر</title>
-        <link>https://blog.solartoolspro.com/articles/1795919749143.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795919749143</link>
         <description>دليلك العملي لتصميم منظومة طاقة شمسية منزلية متكاملة؛ تعلم كيفية اختيار جهد النظام وسعة البطاريات وقدرة الألواح، واستخدم حاسبة المنظومات المنزلية لتحديد المواصفات بدقة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795919749143.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795919749143</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795913499886_0_1795913465751.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>لماذا تُعد أطراف الكابل والوصلات أخطر من الكيبل نفسه في منظومات الطاقة الشمسية؟</title>
-        <link>https://blog.solartoolspro.com/articles/1795966928150.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795966928150</link>
         <description>تحليل هندسي يشرح لماذا تبدأ السخونة والأعطال في أطراف الكابل والوصلات أولاً، مع حساب الحرارة الضائعة وفق قانون القدرة والخطوات الصحيحة للكبس والعزم وفحص السخونة في المنظومات الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795966928150.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795966928150</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795966337867_0_1795966292879.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>الحماية الكهربائية في الطاقة الشمسية: قواطع DC وSPD</title>
-        <link>https://blog.solartoolspro.com/articles/1795799824072.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795799824072</link>
         <description>الفرق بين قواطع التيار المستمر DC والمتردد AC في الطاقة الشمسية، وكيفية اختيار الفيوزات ومانعات الصواعق SPD لحماية منظومتك من الحرائق.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795799824072.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795799824072</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795797855292_0_1795797532288.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>مشبك تصريف المياه للألواح الشمسية: الحل البسيط لمنع الطين وزيادة كفاءة التوليد</title>
-        <link>https://blog.solartoolspro.com/articles/1795797088875.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795797088875</link>
         <description>تعرف على وظيفة مشبك تصريف المياه للألواح الشمسية (Solar Panel Drainage Clip)، وكيف يمنع تراكم الطين والبقع الساخنة (Hotspots) ويرفع كفاءة منظومتك الشمسية بخطوة تركيب بسيطة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795797088875.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1795797088875</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>ألواح المونو مقابل البولي: الفرق الهندسي وأيهما تختار؟</title>
-        <link>https://blog.solartoolspro.com/articles/1795625136417.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795625136417</link>
         <description>مقال هندسي يوضح الفرق بين الألواح الشمسية أحادية البلورة (Mono) ومتعددة البلورات (Poly) من حيث الكفاءة، المعامل الحراري، التدهور الضوئي، وأيهما أنسب لمشروعك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795625136417.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795625136417</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795625047548_0_1795625023169.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>توصيل العاكسات على التوازي (Parallel Inverters): القوانين، الشروط، وأخطاء التركيب</title>
-        <link>https://blog.solartoolspro.com/articles/1795384933942.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795384933942</link>
         <description>دليل هندسي متكامل يشرح آلية ربط العاكسات الشمسية على التوازي لزيادة القدرة في الأنظمة أحادية الطور أو تشكيل أنظمة ثلاثية الطور (Three-Phase)، مع القوانين الرياضية ومعادلات الحساب، شروط التطابق، وتفادي أخطاء اختلال التيار والاحتراق.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795384933942.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795384933942</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795384704816_0_1795384159759.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>الدليل الهندسي الشامل لاختيار الألواح الشمسية وتحديد قدرتها بدقة لمنظومتك</title>
-        <link>https://blog.solartoolspro.com/articles/1795305974924.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795305974924</link>
         <description>دراسة هندسية متعمقة تشرح خطوات حساب قدرة مصفوفة الألواح الشمسية، قراءة المواصفات الفنية (Voc, Vmp, Isc)، التوافق مع منظم الشحن MPPT والإنفرتر، وتأثير الحرارة وساعات الذروة الشمسية لضمان أعلى إنتاجية وكفاءة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795305974924.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795305974924</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795305896396_0_1795305876026.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>دليلك العملي لحساب الأحمال الكهربائية وتجنب أخطاء تيار الإقلاع</title>
-        <link>https://blog.solartoolspro.com/articles/1795912654083.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795912654083</link>
         <description>تعلم الطريقة الهندسية الدقيقة لحصر وحساب الأحمال الكهربائية في منزلك، والفرق بين القدرة المستمرة وقدرة الإقلاع، واستخدم حاسبة الأحمال الكهربائية لتصميم منظومتك بدقة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795912654083.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795912654083</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795911465340_0_1795909209259.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>تأثير زاوية الميلان (Tilt Angle) والاتجاه على إنتاجية الألواح الشمسية: الحساب الهندسي والضبط الفصلي</title>
-        <link>https://blog.solartoolspro.com/articles/1795296858096.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795296858096</link>
         <description>مقال شامل لحساب زاوية ميلان الألواح الشمسية المثلى حسب خط العرض، ومعادلات الفاقد الناتج عن انحراف الزاوية والمسافة الآمنة لمنع التظليل الذاتي بين الصفوف.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795296858096.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795296858096</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795297400590_0_1795295854565.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>الفرق بين منظمات الشحن MPPT و PWM: متى يوفر لك MPPT حتى 30% من الطاقة؟</title>
-        <link>https://blog.solartoolspro.com/articles/1795278172642.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795278172642</link>
         <description>تعرف على الفرق الهندسي الدقيق بين منظم الشحن MPPT ومنظم PWM بالأرقام والمعادلات، واكتشف الحالات العملية التي يوفر لك فيها MPPT ما يصل إلى 30% من طاقة الألواح الشمسية، ومتى يكون PWM خياراً اقتصادياً مناسباً.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795278172642.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795278172642</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795298163624_0_1795277806594.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ما أفضل نسبة شحن لحماية بطاريات الليثيوم؟ دليل ضبط الإنفرتر ومنظم الشحن لإطالة عمرها</title>
-        <link>https://blog.solartoolspro.com/articles/1795230537948.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795230537948</link>
         <description>مقال عملي يوضح أفضل نسبة شحن وتفريغ يومية لبطاريات الليثيوم (LiFePO4)، وكيفية ضبط إعدادات الفولتية وحدود الشحن (SoC Limit) في الإنفرترات الهجينة ومنظمات الشحن MPPT ونظام الـ BMS لتجنب إجهاد الخلايا ومضاعفة عمرها الافتراضي.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795230537948.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795230537948</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795298294566_0_1795230372856.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>متى يجب ترقية نظامك الشمسي من 12V أو 24V إلى 48V؟</title>
-        <link>https://blog.solartoolspro.com/articles/1795206211362.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795206211362</link>
         <description>دراسة حول المعايير الفيزيائية والكهربائية لاختيار جهد النظام الشمسي (12V، 24V، 48V)، وتأثير الجهد على التيار، هبوط الجهد، مقاطع الكابلات، وكفاءة الإنفرتر والبطاريات.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795206211362.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1795206211362</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>أسس تحجيم منظومات الطاقة الشمسية المستقلة والهجينة: المعادلات ومعاملات الأمان</title>
-        <link>https://blog.solartoolspro.com/articles/1795915970385.html</link>
+        <link>https://blog.solartoolspro.com/?id=1795915970385</link>
         <description>تعرف على أسس ومعايير تصميم منظومات الطاقة الشمسية المستقلة والهجينة، وأهم عوامل الأمان والفواقد، واستخدم حاسبة منظومات الطاقة لتقدير احتياجاتك بدقة وسرعة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1795915970385.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1795915970385</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795913390991_0_1795913102950.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيف تكشف بطاريات الليثيوم المجددة والبرمجة الوهمية لنظام الـ BMS قبل الشراء؟</title>
-        <link>https://blog.solartoolspro.com/articles/1794944482025.html</link>
+        <link>https://blog.solartoolspro.com/?id=1794944482025</link>
         <description>مقال فني لكشف غش بطاريات الليثيوم (LiFePO4) في الأسواق، والتمييز بين خلايا الدرجة الأولى (Grade A) والخلايا المستهلكة المعاد برمجة نظام إدارتها (BMS) لإظهار سعة وهمية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1794944482025.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1794944482025</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795301356346_0_1794944447799_0_1794944399960.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>العلاقة الهندسية بين الألواح الشمسية وسعة البطاريات: كيف تضمن قدرة توليد كافية لشحن بطارياتك بدقة؟</title>
-        <link>https://blog.solartoolspro.com/articles/1794676250201.html</link>
+        <link>https://blog.solartoolspro.com/?id=1794676250201</link>
         <description>مقال هندسي  يشرح العلاقة الفيزيائية والتشغيلية بين مصفوفة الألواح الشمسية وسعة البطاريات، وكيفية حساب القدرة الإجمالية المطلوبة لشحن البطاريات بدقة دون عجز أو هدر مالي لـ مدونة أدوات الطاقة والتقنية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1794676250201.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1794676250201</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795310280699_0_1794676093373_0_1794676071523.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>حاسبة الألواح الشمسية: احسب عدد الألواح والقدرة المطلوبة لشحن بطارياتك بدقة</title>
-        <link>https://blog.solartoolspro.com/articles/1794452026579.html</link>
+        <link>https://blog.solartoolspro.com/?id=1794452026579</link>
         <description>دليل تعريفي شامل لتطبيق "حاسبة الألواح الشمسية" (Solar Panels Calculator) المصمم لحساب عدد الألواح الشمسية والقدرة المطلوبة بالواط لشحن البطاريات بدقة هندسية، مع حساب زمن الشحن وإجمالي السعة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1794452026579.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1794452026579</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1794451916558_0_preview.png" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>حاسبة الطاقة الشمسية: كيف تصمم منظومتك بدقة وتتجنب الأخطاء المكلفة؟</title>
-        <link>https://blog.solartoolspro.com/articles/1794446213249.html</link>
+        <link>https://blog.solartoolspro.com/?id=1794446213249</link>
         <description>دليل هندسي متكامل يشرح آلية تصميم المنظومات الشمسية المستقلة والهجينة باستخدام "حاسبة الطاقة الشمسية الذكية" ، وحساب الأحمال، الألواح، البطاريات، ومقاسات الكابلات بدقة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1794446213249.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1794446213249</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1794442450974_0_1794000012287.jpg" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيف تدمج نوعين من الألواح الشمسية بأمان؟</title>
-        <link>https://blog.solartoolspro.com/articles/1794403570603.html</link>
+        <link>https://blog.solartoolspro.com/?id=1794403570603</link>
         <description>​مقال هندسي يوضح كيفية توصيل ألواح شمسية مختلفة السعات أو الأنواع على إنفرتر واحد، مع تفصيل شروط التوالي والتوازي لضمان الكفاءة ومنع التلف.</description>
-        <guid>https://blog.solartoolspro.com/articles/1794403570603.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1794403570603</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795310423236_0_1794360197926_0_1794352344226.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ستة إجراءات لحماية بياناتك عند اقتراب انتهاء عمر الـ SSD</title>
-        <link>https://blog.solartoolspro.com/articles/1794100737290.html</link>
+        <link>https://blog.solartoolspro.com/?id=1794100737290</link>
         <description>مقال فني شامل لفهم آلية تدهور خلايا الـ SSD (مثل TBW ومؤشرات S.M.A.R.T)، مع 6 خطوات طارئة لمنع الفقدان المفاجئ للملفات وحماية بياناتك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1794100737290.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1794100737290</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309880103_0_1794100622901_0_1794100586135.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>استنساخ البرمجيات: ثورة أم قرصنة؟</title>
-        <link>https://blog.solartoolspro.com/articles/1793993155067.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793993155067</link>
         <description>قراءة تقنية وحقوقية في ظاهرة "فايب كودينج" واستنساخ البرمجيات والتطبيقات المدفوعة باستخدام الذكاء الاصطناعي، وأثرها على المطورين المستقلين وقوانين الملكية الفكرية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793993155067.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793993155067</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309980722_0_1793992847961_0_1793992784065.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ظاهرة التدهور المبكر للألواح الشمسية (LID &amp; PID): الأسباب الهندسية وسبل الحماية الميدانية</title>
-        <link>https://blog.solartoolspro.com/articles/1793991448778.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793991448778</link>
         <description>مقال علمي لظاهرتي التدهور الناتج عن الضوء (LID) والتدهور الناتج عن الجهد المثار (PID) في الألواح الشمسية، مع توضيح الميكانيكية الفيزيائية ووسائل الوقاية الميدانية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793991448778.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793991448778</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795310075845_0_1793991388713_0_1793991353012.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ثورة الاتصالات: سامسونج تفعّل ميزة الاتصال بالأقمار الصناعية لهواتف جالاكسي</title>
-        <link>https://blog.solartoolspro.com/articles/1793717414477.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793717414477</link>
         <description>تعرف على ميزة الاتصال بالأقمار الصناعية في هواتف سامسونج جالاكسي، كيف تعمل عند انقطاع التغطية، والتطبيقات المدعومة خارج النطاق الخلوي.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793717414477.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793717414477</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1793717365479_0_images_(15).jpeg" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>الفرق بين الإنفرتر الأوف جريد والأون جريد ومعمارية منظمات الشحن MPPT</title>
-        <link>https://blog.solartoolspro.com/articles/1793478802377.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793478802377</link>
         <description>مقارنة هندسية معمقة بين العواكس المرتبطة بالشبكة والمنفصلة عنها، مع تفصيل آليات عمل منظمات الشحن داخل وخارج الإنفرتر وأثرها على كفاءة المنظومة الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793478802377.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793478802377</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795310179352_0_1793478604399_0_1793478563287.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>طريقة اختيار وفحص بطارية الليثيوم LiFePO4</title>
-        <link>https://blog.solartoolspro.com/articles/1793409596313.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793409596313</link>
         <description>دليل تقني متكامل لاختيار وفحص بطاريات LiFePO4 للطاقة الشمسية، مع تحليل منحنيات الجهد، عمق التفريغ (DOD)، إدارة الحرارة، وشروط قراءة الـ BMS.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793409596313.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793409596313</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795301890406_0_1793409426511_0_IMG_20261031_041608.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>تقنيات ألواح الجيل الجديد (TOPCon مقابل ألواح BC): أيهما تختار لمنظومتك الشمسية؟</title>
-        <link>https://blog.solartoolspro.com/articles/1793207050984.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793207050984</link>
         <description>مقارنة هندسية شاملة بين ألواح TOPCon وألواح الاتصال الخلفي (BC) من حيث الكفاءة، معامل الحرارة، والأداء، وكيف تختار الأنسب لمنظومتك الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793207050984.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793207050984</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795301645841_0_1793206668602_0_1793206633428.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ضبط أولوية الشحن والتفريغ في الإنفرتر الهجين: استراتيجيات الأتمتة لتقليل الاعتماد على الشبكة والمولد</title>
-        <link>https://blog.solartoolspro.com/articles/1793067874507.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793067874507</link>
         <description>مقال هندسي يوضح كيفية ضبط أوضاع وأولويات الطاقة (SBU / SUB / USB) في الإنفرترات الهجينة، واستراتيجيات الأتمتة لحماية البطاريات وتقليل التكاليف.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793067874507.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793067874507</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309579182_0_1793062612494_0_1793062569794.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>موازنة خلايا بطاريات الليثيوم (Cell Balancing): الفرق بين الموازنة النشطة (Active) والسالبة (Passive) وكيف تحمي بنك البطاريات؟</title>
-        <link>https://blog.solartoolspro.com/articles/1793060602825.html</link>
+        <link>https://blog.solartoolspro.com/?id=1793060602825</link>
         <description>مقال هندسي يوضح أهمية موازنة خلايا بطاريات الليثيوم (LiFePO4) عبر نظام BMS، والمقارنة بين الموازنة النشطة والسالبة لحماية بنك البطاريات وزيادة عمره الافتراضي.</description>
-        <guid>https://blog.solartoolspro.com/articles/1793060602825.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1793060602825</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309709008_0_1793060523543_0_1793060482042.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>أجهزة المراقبة والمقابس الذكية (Smart Plugs): كيف تتبع استهلاك أجهزتك المنزلية وتحميها من تذبذب التيار؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792771681165.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792771681165</link>
         <description>مقال عملي حول استخدام المقابس الذكية وأجهزة قياس الطاقة المتقدمة لتتبع استهلاك الأجهزة المنزلية لحظياً، وحمايتها من ارتفاع وانخفاض الجهد الكهربائي عبر الأتمتة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792771681165.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792771681165</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309794904_0_1792771559503_0_1792771514918.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>لينوفو تطرح حواسيبها المحمولة الاقتصادية الجديدة</title>
-        <link>https://blog.solartoolspro.com/articles/1792770993111.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792770993111</link>
         <description>استعراض شامل لأحدث الحواسيب المحمولة الاقتصادية من لينوفو الموجهة للطلاب والموظفين، مع تحليل أبرز المواصفات التي توازن بين الأداء القوي والسعر الاقتصادي المناسب.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792770993111.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792770993111</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309060260_0_1792770965699_0_1792770918128.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>التوصيل على التوالي مقابل التوازي للألواح الشمسية: القواعد الهندسية وحماية حدود الـ MPPT</title>
-        <link>https://blog.solartoolspro.com/articles/1792627605920.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792627605920</link>
         <description>مقال هندسي يوضح الفرق بين التوصيل على التوالي والتوازي للألواح الشمسية، وكيفية حساب الجهود (Voc) والتيارات (Isc) لحماية حدود الـ MPPT في الإنفرتر.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792627605920.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792627605920</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309146934_0_1792627498264_0_1792627071724.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>أسرار معايرة التيارات وحماية SOH عند ربط بطاريات الليثيوم بالتوازي</title>
-        <link>https://blog.solartoolspro.com/articles/1792524275865.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792524275865</link>
         <description>مقال تقني وهندسي عميق يتناول توزيع الأحمال، كابلات التوصيل، فرق الجهد اللحظي، التيارات المتبادلة، حماية نسبة صحة البطارية (SOH)، وتجنب مشكلات ربط البطاريات القديمة بالجديدة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792524275865.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792524275865</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309244447_0_1792520408038_0_1792520386272.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>هل الأفضل بطارية ليثيوم واحدة (10 كيلوواط) أم بطاريتان (5 كيلوواط) بالتوازي؟ (مقارنة هندسية وميدانية)</title>
-        <link>https://blog.solartoolspro.com/articles/1792512930241.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792512930241</link>
         <description>تحليل علمي وميداني يقارن بين استخدام بطارية ليثيوم واحدة بسعة 10 كيلوواط أو بطاريتين بسعة 5 كيلوواط مربوطة بالتوازي في منظومات الطاقة الشمسية، من حيث الاعتمادية، القدرة، والتكلفة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792512930241.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792512930241</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309341028_0_1792512793749_0_1792512741315.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>لماذا لا تعطي الألواح الشمسية قدرتها الاسمية الكاملة؟ (تحليل علمي لفاقد الكفاءة وتأثير الظلال)</title>
-        <link>https://blog.solartoolspro.com/articles/1792460448702.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792460448702</link>
         <description>تحليل فيزيائي وفني يوضح أسباب انخفاض توليد الألواح الشمسية عن قدرتها الاسمية (مثل ألواح 700 واط)، مع دراسة تأثير الغيوم، الظلال الجزئية، والتطورات الحديثة في الألواح المقاومة للتظليل.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792460448702.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792460448702</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795309446232_0_1792460389159_0_1792460040812.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>مراجعة شاملة لهاتف شاومي ريدمي نوت 17 برو ماكس 5G: قوة البطارية والأداء</title>
-        <link>https://blog.solartoolspro.com/articles/1792447789866.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792447789866</link>
         <description>تعرف على مواصفات هاتف Xiaomi Redmi Note 17 Pro Max 5G، والذي يجمع بين شاشة AMOLED فائقة السطوع، ومعالج قوي، وبطارية ضخمة بسعة 10000 مللي أمبير مع شحن سريع 100 واط.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792447789866.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792447789866</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1792447774253_0_b1439971-db81-4fb2-baef-6fc8367d7b00-original.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>أسباب انتفاخ بطاريات الليثيوم وكيف تتجنبها؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792358355428.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792358355428</link>
         <description>أسباب انتفاخ بطاريات الليثيوم في الهواتف ومنظومات الطاقة الشمسية، مع خطوات بسيطة للحفاظ على أمان البطارية وعمرها الافتراضي.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792358355428.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792358355428</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1792358296842_0_1792358219146.jpg" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيف يعمل هاتفك الذكي!</title>
-        <link>https://blog.solartoolspro.com/articles/1792295335433.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792295335433</link>
         <description>تعرف على طريقة عمل الهاتف الذكي، وأبرز مكوناته الداخلية مثل المعالج والشاشة والبطارية وكيف تتفاعل معاً لتلبية أوامرك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792295335433.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792295335433</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795308874231_0_1792295295560_0_1792295241266.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>أشهر بطاريات الليثيوم للمنظومات الشمسية في الأسواق العربية</title>
-        <link>https://blog.solartoolspro.com/articles/1792274925710.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792274925710</link>
         <description>أفضل وأشهر بطاريات الليثيوم LiFePO4 في السوق العربي</description>
-        <guid>https://blog.solartoolspro.com/articles/1792274925710.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792274925710</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795308954583_0_1792273536059_0_1792273089337.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>إدارة وتوزيع الأحمال الكهربائية الحساسة على مخارج الإنفرتر</title>
-        <link>https://blog.solartoolspro.com/articles/1792266564646.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792266564646</link>
         <description>طريقة إدارة وتوزيع الأحمال الكهربائية على مخارج الإنفرتر، وأهم الخطوات لتجنب الأحمال الزائدة وحماية أجهزتك المنزلية بكفاءة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792266564646.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1792266564646</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>الوجه الخفي للإعلانات الرقمية: من التتبع إلى الاختراق</title>
-        <link>https://blog.solartoolspro.com/articles/1792265712080.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792265712080</link>
         <description>تحقيق أمني يكشف عن خطورة استغلال شبكات الإعلانات الرقمية في عمليات التجسس الخفي وهجمات صفر نقرة لاختراق الأجهزة دون تفاعل المستخدم، واستهداف المؤسسات والأفراد.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792265712080.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1792265712080</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>مواصفات ومميزات هاتف هونر HONOR X7e الجديد</title>
-        <link>https://blog.solartoolspro.com/articles/1792265038707.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792265038707</link>
         <description>استعراض شامل لأبرز مواصفات ومميزات هاتف هونر HONOR X7e الجديد، من حيث التصميم والشاشة والأداء وسعة البطارية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792265038707.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792265038707</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1792264856432_0_Honor-X7e-128-6GB-Sunrise-Orange-2-1200x675.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>مواصفات وتصميم هاتف فيفو X500 E الجديد</title>
-        <link>https://blog.solartoolspro.com/articles/1792187575813.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792187575813</link>
         <description>تعرّف على التصميم الأنيق والمواصفات التقنية الكاملة لهاتف vivo X500 E، بما في ذلك الشاشة المتطورة، معالج كوالكوم القوي، والبطارية الضخمة بسعة 7500 ميللي أمبير. تفاصيل ومواصفات هاتف فيفو X500 E الجديد: الأداء والبطارية العملاقة</description>
-        <guid>https://blog.solartoolspro.com/articles/1792187575813.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792187575813</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1792187562624_0_1787720111670_img_f39e8229.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>أسرار وخفايا بطاريات الليثيوم</title>
-        <link>https://blog.solartoolspro.com/articles/1792128040339.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792128040339</link>
         <description>اكتشف الأسرار التقنية وراء بطاريات الليثيوم LiFePO4، وهل تستحق تكلفتها المرتفعة مقارنة بالبطاريات التقليدية؟ دليل شامل حول كفاءة الأداء والعمر الافتراضي في منظومتك الشمسية. أسرار وخفايا بطاريات الليثيوم: هل تستحق فعلاً تكلفتها المرتفعة في منظومتك؟</description>
-        <guid>https://blog.solartoolspro.com/articles/1792128040339.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1792128040339</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>حاسبة زمن البطارية: اعرف الزمن المتبقي لبطاريتك وحافظ على عمرها بسهولة</title>
-        <link>https://blog.solartoolspro.com/articles/1792112167611.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792112167611</link>
         <description>دليل تعريفي لتطبيق حاسبة ومراقب البطارية المصمم لمساعدة أصحاب المنظومات الشمسية في حساب الزمن المتبقي للبطارية بدقة بناءً على الأحمال، نوع البطارية، وعمق التفريغ الآمن (DoD).</description>
-        <guid>https://blog.solartoolspro.com/articles/1792112167611.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792112167611</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1794521741366_0_preview.png" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>دليل أهم إعدادات انفرتر Growatt SPF 6000</title>
-        <link>https://blog.solartoolspro.com/articles/1792103004442.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792103004442</link>
         <description>تعرّف على شرح لأهم إعدادات وبرامج انفرتر Growatt SPF 6000 الأساسية، وكيفية ضبط تيارات الشحن وجهود البطارية وأولويات التشغيل لضمان أداء مثالي لمنظومتك الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792103004442.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792103004442</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1792102974140_0_SPF_6000_ES_Plus_48V_6000W_All-in-OneInverter-1.jpg" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>دليل معايرة وعمر بطاريات الليثيوم و كيف تمنع استنزاف الطاقة وتطيل عمر منظومتك؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792101377545.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792101377545</link>
         <description>تعرف على أفضل الممارسات الفنية لمعايرة بطاريات الطاقة الشمسية، وفهم تأثير عمق التفريغ (DoD) على كفاءة بطاريات الليثيوم لضمان أقصى عمر افتراضي واستدامة طاقة منزلك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792101377545.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1792101377545</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>كيف تقوم بتوصيل بطاريات الليثيوم LiFePO4 على التوازي بأمان؟ (دليل مطابقة الجهد وبروتوكول BMS)</title>
-        <link>https://blog.solartoolspro.com/articles/1792100546017.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792100546017</link>
         <description>اكتشف الطريقة الهندسية الصحيحة لتوصيل بطاريات الليثيوم LiFePO4 على التوازي لزيادة السعة التخزينية، مع أهمية مطابقة الجهد وبروتوكول الاتصال (BMS) لضمان أمان وكفاءة تخزين الطاقة الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792100546017.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1792100546017</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>كيف يعمل الحاسوب؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792099995933.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792099995933</link>
         <description>تعرّف على كيفية عمل الحاسوب وآلية تفاعل المكونات الأساسية مثل المعالج المركزي CPU، الذاكرة العشوائية RAM، ونظام التشغيل في معالجة البيانات وتنفيذ الأوامر.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792099995933.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792099995933</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795308570176_0_1792099941459_0_IMG_20261016_002821.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>دليل الأمان السيبراني: ما هو التصيد الاحتيالي (Phishing) وكيف تحمي بياناتك منه؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792099621579.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792099621579</link>
         <description>تعرّف على مفهوم التصيد الاحتيالي (Phishing)، وكيف يستغل المحتالون الوسائل الرقمية لخداع الضحايا. استكشف أبرز الأدوات والمنصات المستخدمة في فحص الروابط وحماية البريد الإلكتروني.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792099621579.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792099621579</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795308666209_0_1792099501574_0_1792099338725.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ابتكار الإطفاء الذاتي لوصلات MC4: كيف تحمي منظومة الطاقة الشمسية من الحرائق!</title>
-        <link>https://blog.solartoolspro.com/articles/1792094121720.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792094121720</link>
         <description>تعرّف على تقنية الغلاف الذاتي (ASPP / SFEX) لإطفاء حرائق وصلات MC4 في منظومات الطاقة الشمسية. استكشف كيفية عمل كبسولات الإطفاء التلقائية وسعرها وبلد تصنيعها لحماية مشروتك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792094121720.html</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
+        <guid>https://blog.solartoolspro.com/?id=1792094121720</guid><enclosure url="https://blog.solartoolspro.com/images/header_balanced_sky_600w.webp" length="0" type="image/webp" />
     </item>
     <item>
         <title>أشهر 10 أنواع من التهديدات الأمنية الرقمية: كيف تُخترق الأنظمة والشبكات؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792074859781.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792074859781</link>
         <description>استكشف أشهر التهديدات الأمنية والسيبرانية التي تستهدف الأفراد والشركات؛ من البرامج الضارة والتصيد الاحتيالي إلى هجمات DDoS وإنترنت الأشياء، وتعرّف على طرق حماية بياناتك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792074859781.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792074859781</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304435423_0_1792074802871_0_1792074725827.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كابوس الشبكات: كيف تتسلل ديدان الحاسوب إلى جهازك دون تدخل بشري؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792036870154.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792036870154</link>
         <description>تعرّف على ديدان الحاسوب (Computer Worms) وكيف تختلف عن الفيروسات التقليدية. استكشف أبرز طرق انتشارها عبر الإنترنت والبريد الإلكتروني ومشاركة الملفات، وكيف تحمي أجهزتك من مخاطرها.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792036870154.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792036870154</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304529552_0_1792036841608_0_1792036819615.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>ما هو السيرفر (Server). وكيف يعمل دون انقطاع؟</title>
-        <link>https://blog.solartoolspro.com/articles/1792035803944.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792035803944</link>
         <description>دليل شامل لمعرفة ما هو السيرفر (Server) وكيف يعمل 24/7 دون انقطاع. استكشف مكونات الخادم المادية والبرمجية وأهميتها في إدارة الشبكات واستضافة المواقع.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792035803944.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792035803944</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304710403_0_1792035640797_0_SAVE_20261015_063806.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيف تعمل خوارزميات حماية البيانات في الأمن السيبراني!</title>
-        <link>https://blog.solartoolspro.com/articles/1792025155606.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792025155606</link>
         <description>استكشف الفرق بين التشفير الداخلي والخارجي والمنطقي، وأبرز الخوارزميات المستخدمة في تأمين المعلومات وحماية الأجهزة والشركات.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792025155606.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792025155606</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304814067_0_1792025127498_0_1792025025285.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيف تحسب قدرة الألواح الشمسية وعددها بدقة لتغطية الأحمال وشحن البطاريات؟</title>
-        <link>https://blog.solartoolspro.com/articles/1791848475104.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791848475104</link>
         <description>دليل هندسي متكامل لشرح طريقة حساب القدرة الكلية للألواح الشمسية، تحديد عدد الألواح المطلوبة لتغطية الأحمال وإعادة شحن البطاريات بدقة مع مراعاة فواقد النظام وساعات الذروة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1791848475104.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791848475104</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303754222_0_1791860453076_0_1791860405255.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>بطاريات الليثيوم (LiFePO_4) ضد بطاريات الجل: ما الفرق الفعلي وكيف تختار الأنسب لمنظومتك؟</title>
-        <link>https://blog.solartoolspro.com/articles/2.html</link>
+        <link>https://blog.solartoolspro.com/?id=2</link>
         <description>مقارنة هندسية تفصيلية وعميقة تشرح الفروقات الفنية بين بطاريات الليثيوم (LiFePO_4) وبطاريات الجل، من حيث العمر الافتراضي، عمق التفريغ (DoD)، وتكلفة التشغيل لمساعدتك في اختيار الأنسب لمنظومتك الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/2.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=2</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795302151410_0_1791859978477_0_1791859917274.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>الموازنة بين سعة بطاريات الليثيوم ونسبة التفريغ الآمنة (DoD): كيف تحمي استثمارك الطاقي؟</title>
-        <link>https://blog.solartoolspro.com/articles/1791848529049.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791848529049</link>
         <description>دليل هندسي متكامل حول كيفية الموازنة بين سعة بطاريات الليثيوم (LiFePO_4) ونسبة التفريغ الآمنة (DoD)، وكيفية حساب السعة الفعلية بالأمبير-ساعة والكيلوواط-ساعة لضمان استقرار المنظومة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1791848529049.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791848529049</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304071839_0_1794683861586_0_1791860575068_0_1791860529262.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيفية حساب مقاطع الكابلات وقواطع الحماية (DC/AC) لمنظومة الطاقة الشمسية</title>
-        <link>https://blog.solartoolspro.com/articles/3.html</link>
+        <link>https://blog.solartoolspro.com/?id=3</link>
         <description>خطوات هندسية لحساب مقاس السلك النحاسي وقاطع الحماية المناسب لتفادي هبوط الجهد (Voltage Drop) وارتفاع الحرارة الميدانية.</description>
-        <guid>https://blog.solartoolspro.com/articles/3.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=3</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304193472_0_1794687184852_0_1791860142194_0_1791860066501.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كيفية حساب الأحمال الكهربائية واختيار سعة الإنفرتر المناسب</title>
-        <link>https://blog.solartoolspro.com/articles/1791848388438.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791848388438</link>
         <description>دليل هندسي عملي لحساب استهلاك الأجهزة الكهربائية بالواط وتقدير تيارات الإقلاع اللحظية (Surge Power) لاختيار سعة الإنفرتر المناسبة لمنظومة الطاقة الشمسية بأمان وكفاءة.</description>
-        <guid>https://blog.solartoolspro.com/articles/1791848388438.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791848388438</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795304337199_0_1794689604457_0_1791860303471_0_1791860257979.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>تأثير حرارة الصيف على المنظومات الشمسية: كيف تحسب الفواقد وتحمي كابلاتك بدقة؟</title>
-        <link>https://blog.solartoolspro.com/articles/1791848578887.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791848578887</link>
         <description>تعرّف على تأثير درجات الحرارة العالية والمعامل الحراري على إنتاجية الألواح الشمسية وكابلات التوصيل، وكيفية حساب الفواقد واختيار المكونات بدقة باستخدام حاسبة الألواح الشمسية.</description>
-        <guid>https://blog.solartoolspro.com/articles/1791848578887.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791848578887</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303188032_0_1791860695964_0_1791860650298.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>التسلسل الصحيح لإيقاف وتشغيل منظومة الطاقة الشمسية (دليلك الشامل للحفاظ على الأجهزة)</title>
-        <link>https://blog.solartoolspro.com/articles/1791904275849.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791904275849</link>
         <description>تعرف على التسلسل الصحيح والآمن لإيقاف وتشغيل منظومة الطاقة الشمسية عند الصيانة أو السفر. دليل عملي يحميك من أعطال الإنفرتر والبطاريات ويطيل عمر المنظومة</description>
-        <guid>https://blog.solartoolspro.com/articles/1791904275849.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791904275849</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303302745_0_1791905771293_0_847290459_2587328685038913_4216668855495606569_n.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>عاكس الطاقة (الإنفرتر): دليل شامل لأهم أنواعه وكيف تختار الأنسب لمنظومتك الشمسية</title>
-        <link>https://blog.solartoolspro.com/articles/1791933357953.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791933357953</link>
         <description>دليل شامل لعاكس الطاقة الشمسية (الإنفرتر) وأنواعه (الهجين، المستقل، والتفاعلي). تعرف على الموجة الجيبية النقية ومعايير اختيار الإنفرتر المناسب لحماية أجهزتك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1791933357953.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791933357953</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303418926_0_1791937706214_0_1791937666792.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>كابوس الهواتف الاقتصادية: هاتف جديد من العلبة.. ولكنه "مخترق سلفاً"!</title>
-        <link>https://blog.solartoolspro.com/articles/1791984191064.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791984191064</link>
         <description>تعرف على تفاصيل تقرير Bitdefender الأخير حول كيفية اختراق الهواتف قبل وصولها للأسواق، والمخاطر الكبرى لاستغلال عنوان الـ IP الخاص بك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1791984191064.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791984191064</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303635129_0_1791984132453_0_1791984092692.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>أهمية التأريض للمنظومة الشمسية وحمايتها من مخاطر الصواعق</title>
-        <link>https://blog.solartoolspro.com/articles/1791999473028.html</link>
+        <link>https://blog.solartoolspro.com/?id=1791999473028</link>
         <description>تعرف على أهمية التأريض للمنظومة الشمسية وكيفية حمايتها من مخاطر الصواعق والجهد العابر. دليل هندسي شامل لضمان أمان واستقرار نظامك الشمسي بأعلى كفاءة</description>
-        <guid>https://blog.solartoolspro.com/articles/1791999473028.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1791999473028</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303543641_0_1791999447540_0_1791999361388.webp" length="0" type="image/jpeg" />
     </item>
     <item>
         <title>الدليل الشامل لعمل برامج مكافحة الفيروسات وطرق اختيار أفضلها</title>
-        <link>https://blog.solartoolspro.com/articles/1792014861349.html</link>
+        <link>https://blog.solartoolspro.com/?id=1792014861349</link>
         <description>كشف تفصيلي للتقنيات والآليات الذكية التي تستخدمها برامج الحماية للتعرف على البرمجيات الخبيثة والتصدي للهجمات السيبرانية قبل وصولها لبياناتك.</description>
-        <guid>https://blog.solartoolspro.com/articles/1792014861349.html</guid>
+        <guid>https://blog.solartoolspro.com/?id=1792014861349</guid>
         <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1795303050213_0_1792014825233_0_1792014789960.webp" length="0" type="image/jpeg" />
     </item>
 </channel>
