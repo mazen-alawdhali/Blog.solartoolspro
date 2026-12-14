@@ -6,6 +6,13 @@
     <description>دليلك إلى أحدث المقالات التقنية، و أنظمة الطاقة الشمسية و البديلة، والهواتف الذكية والحواسيب.</description>
     <language>ar</language>
     <item>
+        <title>الألواح الشمسية ثنائية الوجه (Bifacial Solar Panels): متى تزيد إنتاجيتك فعلاً وكيف تصمم لها؟</title>
+        <link>https://blog.solartoolspro.com/?id=1797273765693</link>
+        <description>دليل هندسي شامل حول الألواح الشمسية ثنائية الوجه (Bifacial)؛ تعرّف على آلية توليد الطاقة من الوجه الخلفي، شروط الارتفاع ونوع السطح العاكس، وحساب زيادة التيار لحماية منظم الشحن MPPT.</description>
+        <guid>https://blog.solartoolspro.com/?id=1797273765693</guid>
+        <enclosure url="https://raw.githubusercontent.com/mazen-alawdhali/blog.solartoolspro.com/main/images/1797081565855_0_1797081492731.webp" length="0" type="image/jpeg" />
+    </item>
+    <item>
         <title>بروتوكولات الاتصال بين البطارية والإنفرتر (CAN Bus مقابل RS485): دليل الربط الصحيح وحل أخطاء الـ BMS</title>
         <link>https://blog.solartoolspro.com/?id=1797084236331</link>
         <description>دليل هندسي شامل لفهم بروتوكول CAN Bus وRS485 في منظومات الطاقة الشمسية، كيفية ربط بطاريات الليثيوم LiFePO4 مع الإنفرتر الهجين (Deye وGrowatt وVoltronic)، وحل أشهر أخطاء اتصال BMS.</description>
