@@ -547,7 +547,7 @@
             <button type="button" class="tool-btn" onclick="execCmd('insertHorizontalRule')" title="خط فاصل">―</button>
 
             <!-- زر إدراج رابط تشعبي 🔗 -->
-            <button type="button" class="tool-btn" onclick="insertLink()" title="إدراج رابط" style="background-color: #0284c7; color: #fff;">🔗</button>
+            <button type="button" class="tool-btn" onclick="insertLink()" title="إدراج رابط" style="background-color: #0284c7; color: #fff;">🔗</button><button type="button" class="tool-btn" onclick="removeLink()" title="إلغاء الارتباط التشعبي" style="background-color: #d97706; color: #fff; display: inline-flex; align-items: center; justify-content: center;"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18.84 12.25l1.72-1.71a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M5.17 11.75l-1.71 1.71a5 5 0 0 0 7.07 7.07l1.71-1.71"/><line x1="2" y1="2" x2="22" y2="22"/></svg></button>
 
             <!-- زر إدراج فيديو يوتيوب -->
             <button type="button" class="tool-btn" onclick="insertYoutubeVideo()" title="إدراج فيديو يوتيوب" style="background-color: #8b5cf6; color: #fff;">🎬</button>
@@ -556,12 +556,12 @@
             <button type="button" class="tool-btn" onclick="deleteSelectedImage()" title="حذف الصور المحددة" style="background-color: #ef4444; color: #fff; min-width: 42px;">🗑️</button>
 
             <!-- أزرار المحاذاة -->
-            <button type="button" class="tool-btn" onclick="execCmd('justifyRight')" title="محاذاة لليمين">➡️</button>
-            <button type="button" class="tool-btn" onclick="execCmd('justifyCenter')" title="توسيط النص">⏺</button>
-            <button type="button" class="tool-btn" onclick="execCmd('justifyLeft')" title="محاذاة لليسار">⬅️</button>
+            <button type="button" class="tool-btn" onclick="execCmd('justifyRight')" title="محاذاة لليمين" style="font-size: 12px; padding: 6px 10px;">يمين</button>
+            <button type="button" class="tool-btn" onclick="execCmd('justifyCenter')" title="توسيط النص" style="font-size: 12px; padding: 6px 10px;">توسيط</button>
+            <button type="button" class="tool-btn" onclick="execCmd('justifyLeft')" title="محاذاة لليسار" style="font-size: 12px; padding: 6px 10px;">يسار</button>
             
-            <button type="button" class="tool-btn" onclick="execCmd('undo')" title="تراجع">↩️</button>
-            <button type="button" class="tool-btn" onclick="execCmd('redo')" title="إعادة">↪️</button>
+            <button type="button" class="tool-btn" onclick="execCmd('undo')" title="تراجع إلى الخلف" style="font-size: 12px; padding: 6px 10px;">↩️ تراجع إلى الخلف</button>
+            <button type="button" class="tool-btn" onclick="execCmd('redo')" title="تراجع إلى الأمام" style="font-size: 12px; padding: 6px 10px;">↪️ تراجع إلى الأمام</button>
         </div>
         <div id="postBody" class="editor-box" contenteditable="true" placeholder="اكتب نص المقال هنا..." oninput="scheduleAutoSave()"></div>
         <div id="draftStatus" class="draft-status"></div>
@@ -711,7 +711,7 @@
             });
         }
 
-        function insertYoutubeVideo() {
+        function removeLink() { const editor = document.getElementById('postBody'); editor.focus(); restoreSelection(); const sel = window.getSelection(); if (!sel || sel.rangeCount === 0) return showToast('⚠️ يرجى تحديد الرابط أو وضع المؤشر داخله أولاً!', 'error'); const range = sel.getRangeAt(0); let container = range.commonAncestorContainer; if (container.nodeType === 3) container = container.parentNode; const closestAnchor = container && container.closest ? container.closest('a') : null; const hasAnchorInSelection = !range.collapsed && Array.from(editor.querySelectorAll('a')).some(a => sel.containsNode(a, true)); if (!closestAnchor && !hasAnchorInSelection) return showToast('⚠️ النص المحدد لا يحتوي على رابط تشعبي!', 'error'); if (range.collapsed && closestAnchor && editor.contains(closestAnchor)) { const r = document.createRange(); r.selectNodeContents(closestAnchor); sel.removeAllRanges(); sel.addRange(r); } document.execCommand('unlink', false, null); if (closestAnchor && closestAnchor.parentNode && editor.contains(closestAnchor)) { while (closestAnchor.firstChild) closestAnchor.parentNode.insertBefore(closestAnchor.firstChild, closestAnchor); closestAnchor.remove(); } scheduleAutoSave(); showToast('🔓 تم إلغاء الارتباط التشعبي وبقاء النص بنجاح!', 'success'); } function insertYoutubeVideo() {
             showCustomPrompt('🎬 إدراج فيديو يوتيوب', 'أدخل رابط فيديو يوتيوب (YouTube URL) أو كود التضمين:', '', 'https://www.youtube.com/watch?v=...', function(input) {
                 if (!input || !input.trim()) return;
 
