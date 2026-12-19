@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "https://solartoolspro.com/blog/$1",
+      "permanent": true
+    }
+  ]
+}
